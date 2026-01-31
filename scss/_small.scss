@@ -1,0 +1,128 @@
+/* Prevent adjustments of font size after orientation changes in IE on Windows Phone and in iOS.  */
+html {
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+}
+
+/*  Apply a natural box layout model to all elements  */
+* {
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+} // end all elements
+
+
+/* --------------------------- BODY --------------------------- */
+body {
+    font-family: $defaultFont;
+    font-weight: $normalWeight;
+    min-width: 320px;
+}
+
+
+/* --------------------------- HEADER --------------------------- */
+header {
+    display: grid;
+    grid-template-columns: 50px auto;
+    column-gap: $gutter;
+    align-items: center; //vertically
+    padding: .5rem $gutter;
+    span {
+        font-size: 1.6rem;
+        font-weight: $mediumWeight;
+        color: $primaryColor;
+    }
+} // end header
+
+
+/* --------------------------- NAVIGATION STUFF GOES HERE --------------------------- */
+#navWrapper {
+    background-color: $secondaryColor;
+    border-radius: 20px;
+}
+
+nav {
+    ul {
+        padding: 0;
+        margin: 0;
+    }
+    ul li {
+        list-style-type: none;
+    }
+    ul li a {
+        color: $primaryColor;
+        text-align: center;
+        text-decoration: none;
+        display: block;
+        padding: 1rem 0;
+        border-bottom: dashed 1px $primaryColor;
+        font-weight: $semiBoldWeight;
+    }
+    ul li:last-child a { //remove dash from last nav item
+        border-bottom: none;
+    }
+    ul li.active a {
+        color: #FFFFFF;
+        background-color: $accentColor;
+        font-weight: $boldWeight;
+        border-radius: 20px 20px 0 0;
+    }
+}// end nav
+
+
+/* --------------------------- MAIN --------------------------- */
+main {
+    margin: 1rem 2vw;
+    img {
+        width: 98%;
+        height: auto;
+        margin-left: 1%;
+        margin-top: 1rem;
+        border-radius: 50px 0 50px 0;
+    }
+    h1 {
+        color: $primaryColor;
+        font-size: 1.6rem;
+        font-weight: $boldWeight;
+        margin-top: 3rem;
+        margin-left: .2rem;
+    }
+    video {
+        width: 98%;
+        margin-left: 1%;
+        border-radius: 20px;
+    }
+    details {
+        summary {
+            width: 98%;
+            margin-top: .4rem;
+            margin-left: 1%;
+            background-color: $primaryColor;
+            color: #FFFFFF;
+            font-weight: $boldWeight;
+            padding: 1.2rem;
+            border-radius: 0 20px 0 20px;
+        }
+        summary span {
+            margin-left: .6rem;
+        }
+        p {
+            padding: .2rem 2%;
+        }
+    }
+}// end main
+
+
+/* --------------------------- FOOTER --------------------------- */
+#footerWrapper {
+    background-color: #262626;
+    margin-top: 5rem;
+}// end footer wrapper
+
+footer {
+    font-size: .85rem;
+    padding: 1rem $gutter;
+    color: $secondaryColor;
+    text-align: center;
+    line-height: $leading;
+}// end footer

@@ -1,0 +1,16 @@
+header, nav, main {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* NAVIGATION STUFF GOES HERE */
+nav ul {
+    justify-content: flex-end;
+}// end nav
+
+/* MAIN STUFF GOES HERE */
+main {
+    h1 {
+        margin-left: .6rem;
+    }
+}// end main

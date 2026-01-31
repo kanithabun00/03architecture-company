@@ -1,0 +1,30 @@
+/* NAVIGATION STUFF GOES HERE */
+#navWrapper {
+    border-radius: 0;
+}
+
+nav {
+    ul {
+        display: flex;
+        justify-content: space-around;
+    }
+    ul li a{
+        border: none;
+        padding: 1rem 6rem;
+    }
+    ul li a:hover {
+        text-decoration: underline;
+        text-decoration-style: wavy;
+        text-underline-offset: 5px;
+    }
+    ul li.active a {
+        border-radius: 0 20px 0 0;
+    }
+}// end nav
+
+/* MAIN STUFF GOES HERE */
+main {
+    h1 {
+        margin-left: .4rem;
+    }
+}// end main
